@@ -35,7 +35,7 @@ git clone -b v2025.08.20_old https://github.com/Mr-Method/Ponmon ./Ponmon
 ```
 
 #### Ручне завантаження
-Завантажте архів з [релізів GitHub](https://github.com/Mr-Method/Ponmon/releases) та розпакуйте в `/usr/local/nodeny/modules/Ponmon`.
+Завантажте архів з [GitHub](https://github.com/Mr-Method/Ponmon/) та розпакуйте в `/usr/local/nodeny/modules/Ponmon`.
 
 ### Крок 2: Встановлення залежностей
 
@@ -123,13 +123,13 @@ DROP TRIGGER IF EXISTS `tr_aft_upd_pon`;
 
 **Налаштування → Модулі → PON-Monitor**
 
-<img width="732" height="616" alt="image" src="https://github.com/user-attachments/assets/cb09f80b-1d88-4bb8-b629-4f4ab574e068" />
+<img width="680" height="666" alt="image" src="https://github.com/Mr-Method/Ponmon/blob/assets/screenshots/tune_modules_ponmon.png?raw=true" />
 
 ### Крок 2: Налаштування ядра
 
 **Налаштування → Ядро → Моніторинг PON**
 
-<img width="736" height="675" alt="image" src="https://github.com/user-attachments/assets/5a9bc68a-580f-49c1-821b-88859dfc1481" />
+<img width="724" height="686" alt="image" src="https://github.com/Mr-Method/Ponmon/blob/assets/screenshots/tune_kernel_ponmon.png?raw=true" />
 
 ### Крок 3: Додавання OLT серверів
 
@@ -140,7 +140,7 @@ DROP TRIGGER IF EXISTS `tr_aft_upd_pon`;
 
 **Налаштування → OLT Сервера  → Додати OLT**
 
-<img width="755" height="642" alt="image" src="https://github.com/user-attachments/assets/c281bbda-4b7c-4f6c-8a57-c34382a49bf1" />
+<img width="757" height="503" alt="image" src="https://github.com/Mr-Method/Ponmon/blob/assets/screenshots/o_pon_olt_new.png?raw=true" />
 
 Для кожного OLT вкажіть:
 - **Назва**: ідентифікатор OLT
@@ -150,7 +150,7 @@ DROP TRIGGER IF EXISTS `tr_aft_upd_pon`;
 - **Модель**: модель обладнання
 - **Параметри**: додаткові налаштування в текстовому форматі відповідно до вашого обладнання. Їх приклад є за посиланням "HELP"
 
-<img width="1301" height="621" alt="image" src="https://github.com/user-attachments/assets/7d874860-6bda-491b-a9b8-8c7443e77e3c" />
+<img width="1301" height="621" alt="image" src="https://github.com/Mr-Method/Ponmon/blob/assets/screenshots/o_pon_olt_help.png?raw=true" />
 
 ## Запуск та тестування
 
@@ -261,7 +261,7 @@ perl /usr/local/nodeny/_noponmon.pl -o=2 -vv
 
 Надайте адміністраторам права доступу:
 
-<img width="383" height="164" alt="image" src="https://github.com/user-attachments/assets/fbf95e48-2ac0-4a60-b83b-163df0623bbe" />
+<img width="383" height="164" alt="image" src="https://raw.githubusercontent.com/Mr-Method/Ponmon/refs/heads/assets/screenshots/admin_privilegies.png" />
 
 Перейдіть по адресі для перегляду відсканованих ONU:
 ```
