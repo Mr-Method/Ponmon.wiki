@@ -43,7 +43,7 @@
 
 **Призначення:** Отримання детальної інформації про конкретну ONU.
 
-<img width="309" height="245" alt="image" src="https://github.com/user-attachments/assets/ef79dd7f-b004-4776-8ad5-2b792c8354ae" />
+<img width="296" height="251" alt="image" src="https://raw.githubusercontent.com/Mr-Method/Ponmon/refs/heads/assets/screenshots/ajOnuInfo.png" />
 
 Відображається, якщо функція підтримується модулем вендору
 
@@ -51,26 +51,25 @@
 
 **Призначення:** Генерація графіків потужності сигналу для ONU.
 
-<img width="1278" height="566" alt="image" src="https://github.com/user-attachments/assets/86bc10da-7485-4628-a490-9565d02c3434" />
+<img width="1285" height="417" alt="image" src="https://raw.githubusercontent.com/Mr-Method/Ponmon/refs/heads/assets/screenshots/ajOnuGraph.png" />
 
 ### 3. ajOnuFdb.pl - FDB таблиця
 
 **Призначення:** Отримання FDB записів для конкретної ONU.
 
-<img width="1250" height="485" alt="image" src="https://github.com/user-attachments/assets/541a84ec-8589-4ffd-ac9a-602f7b27ea8c" />
+<img width="749" height="219" alt="image" src="https://raw.githubusercontent.com/Mr-Method/Ponmon/refs/heads/assets/screenshots/ajOnuFdb.png" />
 
 ### 4. ajOnuPlace.pl - Прив'язка ONU
 
 **Призначення:** Управління прив'язками ONU до абонентів або ТКД.
 
-<img width="262" height="204" alt="image" src="https://github.com/user-attachments/assets/55acd394-e337-47ff-a501-780e7f6332e8" />
-<img width="300" height="145" alt="image" src="https://github.com/user-attachments/assets/5fa8561f-0ff4-4dac-95d7-072d1daed4f3" />
+<img width="279" height="277" alt="image" src="https://raw.githubusercontent.com/Mr-Method/Ponmon/refs/heads/assets/screenshots/ajOnuPlace.png" />
 
 ### 5. ajOnuMenu.pl - Меню дій з ONU
 
 **Призначення:** Виконання команд управління ONU.
 
-<img width="243" height="148" alt="image" src="https://github.com/user-attachments/assets/336b0b23-7678-4b1f-854a-ec49578da10c" />
+<img width="241" height="184" alt="image" src="https://raw.githubusercontent.com/Mr-Method/Ponmon/refs/heads/assets/screenshots/ajOnuMenu.png" />
 
 Відображається за наявності хоч одного пункту, та з урахуванням прав доступу і в залежності від вендору
 
@@ -78,5 +77,5 @@
 
 **Призначення:** Відображення блоку PON в картці абонента.
 
-<img width="979" height="149" alt="image" src="https://github.com/user-attachments/assets/20a8972b-4aeb-4386-be4d-2f6386eb54f7" />
+<img width="960" height="131" alt="image" src="https://raw.githubusercontent.com/Mr-Method/Ponmon/refs/heads/assets/screenshots/ajUserOnu.png" />
 
